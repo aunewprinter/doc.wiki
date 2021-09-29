@@ -9,6 +9,6 @@ cd myapp
 
 
 
-Git
-.gitignore
+# Git
+## .gitignore
 * [Пример 01](https://ru.hexlet.io/courses/git_base/lessons/git_gitignore/theory_unit)
