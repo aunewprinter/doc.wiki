@@ -12,4 +12,4 @@ cd myapp
 # Git
 ## .gitignore
 * [Пример 01](https://ru.hexlet.io/courses/git_base/lessons/git_gitignore/theory_unit)
-* [Пример 02](https://tyapk.ru/blog/post/gitignore)
+* [Пример 02 (много практических примеров)](https://tyapk.ru/blog/post/gitignore)
