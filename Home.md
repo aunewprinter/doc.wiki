@@ -4,9 +4,14 @@ Welcome to the doc wiki!
 ## Hello world
 * [Пример кода](https://www.internet-technologies.ru/articles/hello-world-s-pomoschyu-node-js-i-express.html)
 
-mkdir myapp
-cd myapp
+``` bash
+> mkdir myapp
+> cd myapp
+> npm init
+  ? изменить (index.js) на: app.js
+> npm install express --save
 
+```
 
 
 # Git
